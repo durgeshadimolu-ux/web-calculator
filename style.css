@@ -1,0 +1,116 @@
+
+/* Page design */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #e9edf5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+}
+
+/* Calculator box */
+.calculator {
+    background: #22252d;
+    padding: 25px;
+    border-radius: 15px;
+    width: 320px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.calculator h2 {
+    color: white;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Display screen */
+#display {
+    width: 100%;
+    height: 65px;
+    margin-bottom: 20px;
+
+    background: #f4f4f4;
+    border: none;
+    border-radius: 8px;
+
+    text-align: right;
+    font-size: 28px;
+    padding: 10px;
+}
+
+/* Button layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+/* Button design */
+button {
+    height: 55px;
+    border: none;
+    border-radius: 8px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    background: #3a3f4b;
+    color: white;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #555c6b;
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/* Operator buttons */
+button:nth-child(4n) {
+    background: #ff9500;
+}
+
+button:last-child {
+    background: #16a085;
+}
+
+.history {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    width: 320px;
+}
+
+.history h3 {
+    margin-bottom: 10px;
+    color: #22252d;
+}
+
+.history ul {
+    list-style: none;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.history li {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
